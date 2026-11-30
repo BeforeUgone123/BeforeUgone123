@@ -1,4 +1,9 @@
-### Hi, I'm BeforeUgone 👋
+<a href="https://beforeugone.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeforeUgone123/BeforeUgone123/main/assets/banner-dark.svg">
+    <img alt="BeforeUgone — 相信相信的力量" src="https://raw.githubusercontent.com/BeforeUgone123/BeforeUgone123/main/assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 **Full-Stack & Cross-Platform Engineer** specializing in **Expo**, **React Native**, and **RNOH (React Native OpenHarmony)** — building cross-platform apps, HarmonyOS developer terminals, and AI coding agent tooling.
 
