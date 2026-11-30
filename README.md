@@ -1,1 +1,29 @@
+### Hi, I'm BeforeUgone 👋
+
+**Full-Stack & Cross-Platform Engineer** specializing in **Expo**, **React Native**, and **RNOH (React Native OpenHarmony)** — building cross-platform apps, HarmonyOS developer terminals, and AI coding agent tooling.
+
+**全栈 & 跨端工程师**，精通 **Expo / React Native** 与 **RNOH（React Native OpenHarmony）** 项目兼容；专注三端应用、鸿蒙开发者终端与 AI Coding Agent 工具链。
+
+---
+
+#### What I Build / 在做什么
+
+- **A Mystery Project (Stealth) · 神秘项目（闭源）**  
+  Cross-platform **Expo / React Native** app across iOS, Android, and HarmonyOS with **RNOH** compatibility & native bridging.  
+  基于 **Expo / React Native** 与 **RNOH** 的 iOS / Android / HarmonyOS 三端适配、原生能力桥接与体验打磨。
+
+- [**Emberline**](https://github.com/BeforeUgone123/Emberline) & [**Emberline-agent**](https://github.com/BeforeUgone123/Emberline-agent) (`C++` · `Node.js`)  
+  Desktop-grade HarmonyOS developer terminal rendered with Ghostty, paired with a hardened WebSocket PTY backend.  
+  基于 Ghostty 渲染的鸿蒙桌面级开发者终端，以及配套的安全加固 WebSocket PTY 后端。
+
+- [**BF-Agent-Ledger**](https://github.com/BeforeUgone123/BF-Agent-Ledger) (`QML`)  
+  An Omarchy bar widget tracking AI coding agent usage, limits, activity, and token breakdowns.  
+  面向 Omarchy 桌面的 AI Agent 用量、限额与 Token 统计状态栏组件。
+
+#### Token Activity
+
 [![Tokens Stats](https://tokens.ci/api/embed/BeforeUgone123/svg?tokens=compact&cost=compact)](https://tokens.ci/u/BeforeUgone123)
+
+---
+
+🌐 [www.beforeugone.com](https://www.beforeugone.com) · 𝕏 [@BeforeUgone520](https://x.com/BeforeUgone520)
