@@ -27,7 +27,14 @@
 
 #### Token Activity
 
-[![Tokens Stats](https://tokens.ci/api/embed/BeforeUgone123/svg?view=3d)](https://tokens.ci/u/BeforeUgone123)
+<p align="center">
+  <a href="https://tokens.ci/u/BeforeUgone123">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tokens.ci/api/embed/BeforeUgone123/svg?view=3d">
+      <img alt="Tokens Stats" src="https://tokens.ci/api/embed/BeforeUgone123/svg?view=3d&amp;theme=light">
+    </picture>
+  </a>
+</p>
 
 ---
 
