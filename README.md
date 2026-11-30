@@ -22,7 +22,7 @@
 
 #### Token Activity
 
-[![Tokens Stats](https://tokens.ci/api/embed/BeforeUgone123/svg?tokens=compact&cost=compact)](https://tokens.ci/u/BeforeUgone123)
+[![Tokens Stats](https://tokens.ci/api/embed/BeforeUgone123/svg?view=3d)](https://tokens.ci/u/BeforeUgone123)
 
 ---
 
