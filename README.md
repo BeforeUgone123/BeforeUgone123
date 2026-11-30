@@ -26,4 +26,4 @@
 
 ---
 
-🌐 [www.beforeugone.com](https://www.beforeugone.com) · 𝕏 [@BeforeUgone520](https://x.com/BeforeUgone520)
+🌐 [beforeugone.com](https://beforeugone.com) · 𝕏 [@BeforeUgone520](https://x.com/BeforeUgone520)
